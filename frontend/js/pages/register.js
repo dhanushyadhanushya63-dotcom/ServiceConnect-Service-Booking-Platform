@@ -58,10 +58,10 @@ document.addEventListener('DOMContentLoaded', () => {
       phone: document.getElementById('reg-phone').value,
       email: document.getElementById('reg-email').value,
       password: passInput.value,
-      city: document.getElementById('reg-city').value,
+      city: document.getElementById('reg-city').value.trim(),
       categoryId: regCategory.value,
       experienceYears: document.getElementById('reg-exp').value,
-      area: document.getElementById('reg-area').value,
+      area: document.getElementById('reg-area').value.trim(),
       serviceName: document.getElementById('reg-service-name').value,
       basePrice: document.getElementById('reg-service-price').value,
       bio: document.getElementById('reg-bio').value
