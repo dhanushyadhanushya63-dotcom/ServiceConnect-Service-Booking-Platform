@@ -192,6 +192,10 @@
     if (existing) existing.remove();
   }
 
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeModal();
+  });
+
   /* ---------- Consumer Navbar & Footer ---------- */
   function renderNavbar(activePage) {
     const target = document.getElementById('app-navbar');
