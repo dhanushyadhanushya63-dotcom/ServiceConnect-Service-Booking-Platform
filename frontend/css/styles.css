@@ -1472,3 +1472,8 @@ tr:last-child td {
   border-radius: var(--radius-lg);
   color: var(--text-muted);
 }
+
+::selection {
+  background: rgba(37, 99, 235, 0.16);
+  color: #0f172a;
+}
