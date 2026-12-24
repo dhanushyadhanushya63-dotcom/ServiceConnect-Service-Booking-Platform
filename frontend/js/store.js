@@ -226,6 +226,22 @@
         completedJobs: 0,
         ratingAvg: 0,
         reviewCount: 0
+      },
+      {
+        id: 106,
+        userId: 3,
+        categoryId: 5,
+        bio: 'Custom door alignment, modular hinge repair, and flat-pack furniture assembly.',
+        experienceYears: 7,
+        city: 'Chennai',
+        area: 'Adyar & Besant Nagar',
+        available: true,
+        workingHours: '09:00 AM – 07:00 PM',
+        approvalStatus: 'APPROVED',
+        verified: true,
+        completedJobs: 52,
+        ratingAvg: 4.8,
+        reviewCount: 1
       }
     ],
 
