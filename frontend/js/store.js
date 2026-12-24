@@ -329,6 +329,16 @@
         basePrice: 599,
         durationMins: 60,
         active: true
+      },
+      {
+        id: 211,
+        providerId: 106,
+        categoryId: 5,
+        name: 'Door Hinge & Lock Repair',
+        description: 'Alignment, hinge replacement, and latch servicing.',
+        basePrice: 399,
+        durationMins: 45,
+        active: true
       }
     ],
 
