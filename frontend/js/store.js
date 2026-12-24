@@ -371,6 +371,16 @@
         basePrice: 399,
         durationMins: 45,
         active: true
+      },
+      {
+        id: 212,
+        providerId: 107,
+        categoryId: 6,
+        name: '1-Room Interior Repainting',
+        description: '2-coat low-VOC emulsion finish with furniture masking.',
+        basePrice: 2499,
+        durationMins: 240,
+        active: true
       }
     ],
 
