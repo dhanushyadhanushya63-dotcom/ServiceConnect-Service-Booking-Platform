@@ -1,10 +1,10 @@
 # Frontend Changelog
 
-## 1.1.0
-- Added SEO metadata, SVG favicon, web app manifest, and `robots.txt`.
-- Added keyboard focus-visible outlines, ARIA attributes, and Escape-key modal/search dismissal.
-- Expanded service catalog with verified Carpentry and Painting listings.
-- Added API, MySQL mapping, booking workflow, and accessibility docs under `frontend/docs/`.
+## 1.2.0
+- Redesigned Home page & global palette to warm Orange & Deep Teal consumer theme.
+- Fixed hero showcase card stability and removed floating badge overlap.
+- Added Most Booked Services quick-book cards and trust metrics strip.
+- Added `database/` MySQL schema/seed and `backend/` Spring Boot REST API.
 
-## 1.0.0
-- Launched consumer Home, Services, Login, Registration, Customer, Provider, and Admin views.
+## 1.1.0
+- Added SEO metadata, SVG favicon, web app manifest, and accessibility enhancements.
