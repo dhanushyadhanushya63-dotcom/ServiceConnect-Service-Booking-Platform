@@ -259,7 +259,7 @@ document.addEventListener('DOMContentLoaded', () => {
           </div>
           <div class="form-group">
             <label class="form-label" for="comp-desc">Details</label>
-            <textarea id="comp-desc" class="form-control" rows="3" placeholder="Tell us how we can help..." required></textarea>
+            <textarea id="comp-desc" class="form-control" rows="3" minlength="10" placeholder="Tell us how we can help..." required></textarea>
           </div>
           <button type="submit" class="btn btn-primary" style="width:100%">Send to Support</button>
         </form>
