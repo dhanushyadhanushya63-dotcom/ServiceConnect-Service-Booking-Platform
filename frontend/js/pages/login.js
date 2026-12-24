@@ -21,7 +21,7 @@ document.addEventListener('DOMContentLoaded', () => {
   document.getElementById('login-form').addEventListener('submit', (e) => {
     e.preventDefault();
     const res = api.login(
-      document.getElementById('login-email').value,
+      document.getElementById('login-email').value.trim(),
       passInput.value
     );
     if (!res.ok) {
