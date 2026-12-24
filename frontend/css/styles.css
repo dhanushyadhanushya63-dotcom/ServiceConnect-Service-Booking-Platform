@@ -1497,3 +1497,9 @@ tr:last-child td {
 .category-card:active {
   transform: translateY(-1px) scale(0.99);
 }
+
+.form-control:disabled {
+  background: var(--bg-subtle);
+  color: var(--text-muted);
+  cursor: not-allowed;
+}
