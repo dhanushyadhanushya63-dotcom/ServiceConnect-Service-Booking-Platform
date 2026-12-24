@@ -150,6 +150,9 @@
 
   function toast(message, type = 'info') {
     const container = ensureToastContainer();
+    while (container.children.length >= 3) {
+      container.firstElementChild.remove();
+    }
     const item = document.createElement('div');
     item.className = `toast ${type}`;
     const icon = type === 'success' ? '✓' : type === 'error' ? '!' : '•';
