@@ -242,6 +242,22 @@
         completedJobs: 52,
         ratingAvg: 4.8,
         reviewCount: 1
+      },
+      {
+        id: 107,
+        userId: 6,
+        categoryId: 6,
+        bio: 'Interior texture finishes, damp-proof primer coating, and room repainting.',
+        experienceYears: 6,
+        city: 'Chennai',
+        area: 'Anna Nagar & OMR',
+        available: true,
+        workingHours: '09:00 AM – 06:30 PM',
+        approvalStatus: 'APPROVED',
+        verified: true,
+        completedJobs: 44,
+        ratingAvg: 4.7,
+        reviewCount: 1
       }
     ],
 
