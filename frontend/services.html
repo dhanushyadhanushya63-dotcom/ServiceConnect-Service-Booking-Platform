@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Browse Services &amp; Professionals — ServiceConnect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="app-navbar"></div>
+
+  <main class="container section" style="padding-top:34px">
+    <div class="section-header anim-fade-up">
+      <div>
+        <h1 style="margin:0 0 6px;font-size:32px;letter-spacing:-0.025em">Find Trusted Local Professionals</h1>
+        <p>Filter by service, compare rates side-by-side, and schedule your preferred visit time.</p>
+      </div>
+      <div id="services-result-count" class="badge badge-neutral">Loading...</div>
+    </div>
+
+    <div class="card mb-3 anim-fade-up delay-1">
+      <div class="form-row" style="grid-template-columns: 2fr 1fr 1fr; align-items:end">
+        <div class="form-group" style="margin-bottom:0">
+          <label class="form-label" for="filter-query">Search service, pro, or locality</label>
+          <input type="text" id="filter-query" class="form-control" placeholder="e.g. Electrician, Adyar, Fan, Cleaning..." />
+        </div>
+        <div class="form-group" style="margin-bottom:0">
+          <label class="form-label" for="filter-sort">Sort by</label>
+          <select id="filter-sort" class="form-control">
+            <option value="rating">Highest Rated</option>
+            <option value="price_asc">Lowest Starting Price</option>
+            <option value="experience">Most Experienced</option>
+          </select>
+        </div>
+        <div class="form-group" style="margin-bottom:0">
+          <label class="form-label">Availability</label>
+          <label class="flex items-center gap-2" style="padding:10px 12px;border:1px solid var(--border-medium);border-radius:var(--radius-sm);cursor:pointer">
+            <input type="checkbox" id="filter-available" />
+            <span style="font-size:14px;font-weight:600">Available Today</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="pill-tabs mt-3" id="category-pills"></div>
+    </div>
+
+    <div class="grid-3" id="providers-list"></div>
+  </main>
+
+  <div class="compare-tray hidden" id="compare-tray">
+    <div>
+      <strong id="compare-count-label">0 selected</strong>
+      <div style="font-size:12px;color:#cbd5e1">Compare up to 3 professionals</div>
+    </div>
+    <div class="flex items-center gap-2">
+      <button type="button" class="btn btn-primary btn-sm" id="open-compare-btn">Compare Side-by-Side</button>
+      <button type="button" class="btn btn-ghost btn-sm" style="color:#fff" id="clear-compare-btn">Clear</button>
+    </div>
+  </div>
+
+  <div id="app-footer"></div>
+
+  <script defer src="js/store.js"></script>
+  <script defer src="js/ui.js"></script>
+  <script defer src="js/pages/services.js"></script>
+</body>
+</html>

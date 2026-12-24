@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ServiceConnect — Book Trusted Home &amp; Local Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="app-navbar"></div>
+
+  <!-- Consumer Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="anim-fade-up">
+        <span class="hero-eyebrow">
+          <span class="live-dot"></span>
+          Same-day verified pros available in your city
+        </span>
+        <h1>Home services, <span class="hero-gradient-text">simple &amp; reliable.</span></h1>
+        <p class="hero-subtitle">
+          Find background-checked electricians, plumbers, cleaners, and appliance technicians near you. Compare prices upfront and book in under a minute.
+        </p>
+
+        <form class="hero-search-bar" id="hero-search-form">
+          <input type="text" id="hero-query" placeholder="What do you need help with? e.g. Fan repair, Leak, AC..." />
+          <select id="hero-category">
+            <option value="ALL">All Services</option>
+          </select>
+          <button type="submit" class="btn btn-primary btn-lg">Search Pros</button>
+        </form>
+
+        <div class="quick-tags">
+          <span>Popular:</span>
+          <button type="button" class="quick-tag-btn" data-quick-cat="1">⚡ Electrician</button>
+          <button type="button" class="quick-tag-btn" data-quick-cat="2">🔧 Plumber</button>
+          <button type="button" class="quick-tag-btn" data-quick-cat="3">✨ Deep Cleaning</button>
+          <button type="button" class="quick-tag-btn" data-quick-cat="4">❄️ AC Service</button>
+        </div>
+      </div>
+
+      <!-- Animated Showcase Card -->
+      <div class="hero-visual-wrap anim-scale-pop delay-2">
+        <div class="hero-float-badge hero-float-top">
+          <span style="font-size:18px">🛡️</span>
+          <div>
+            <div style="font-size:12.5px">ID &amp; Skill Verified</div>
+            <div class="text-muted" style="font-size:11px;font-weight:500">100% trusted professionals</div>
+          </div>
+        </div>
+
+        <div class="hero-visual-card">
+          <div class="flex items-center justify-between mb-3">
+            <div class="flex items-center gap-2">
+              <span class="avatar-circle avatar-lg">SK</span>
+              <div>
+                <div class="fw-700" style="font-size:16px">Suresh Kumar</div>
+                <div class="text-muted" style="font-size:13px">⚡ Master Electrician • Adyar</div>
+              </div>
+            </div>
+            <span class="badge badge-verified">★ 4.9 (142 jobs)</span>
+          </div>
+
+          <div style="background:var(--bg-page);border:1px solid var(--border-light);border-radius:var(--radius-md);padding:14px;margin-bottom:14px">
+            <div class="flex items-center justify-between mb-1">
+              <span class="fw-600" style="font-size:14px">Switchboard &amp; MCB Repair</span>
+              <strong style="font-size:16px">₹349</strong>
+            </div>
+            <div class="text-muted" style="font-size:12.5px">🕒 Today • 10:00 AM – 11:00 AM • Pay after service</div>
+          </div>
+
+          <div class="flex items-center justify-between">
+            <span class="badge badge-accepted">Confirmed • On the way</span>
+            <a href="services.html?cat=1" class="btn btn-primary btn-sm">Book Similar Pro →</a>
+          </div>
+        </div>
+
+        <div class="hero-float-badge hero-float-bottom">
+          <span style="font-size:18px">⭐</span>
+          <div>
+            <div style="font-size:12.5px">4.8 / 5 Avg Rating</div>
+            <div class="text-muted" style="font-size:11px;font-weight:500">Loved by local families</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Categories -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <h2>What do you need today?</h2>
+          <p>Choose a service to browse transparent pricing and nearby professionals.</p>
+        </div>
+        <a href="services.html" class="btn btn-secondary">View All Services →</a>
+      </div>
+      <div class="grid-3" id="home-categories-grid"></div>
+    </div>
+  </section>
+
+  <!-- Trust Guarantees -->
+  <section class="section" style="background:var(--bg-surface);border-top:1px solid var(--border-light);border-bottom:1px solid var(--border-light)">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <h2>Why households choose ServiceConnect</h2>
+          <p>Designed to make booking home help stress-free and predictable.</p>
+        </div>
+      </div>
+      <div class="grid-4">
+        <div class="card reveal">
+          <div style="font-size:26px;margin-bottom:10px">🪪</div>
+          <h3 style="margin:0 0 6px;font-size:16.5px">Verified Professionals</h3>
+          <p class="text-secondary" style="margin:0;font-size:13.5px">Every service provider is reviewed and approved before appearing on the platform.</p>
+        </div>
+        <div class="card reveal delay-1">
+          <div style="font-size:26px;margin-bottom:10px">💰</div>
+          <h3 style="margin:0 0 6px;font-size:16.5px">Upfront Pricing</h3>
+          <p class="text-secondary" style="margin:0;font-size:13.5px">See exact starting rates and compare pros side-by-side before you book.</p>
+        </div>
+        <div class="card reveal delay-2">
+          <div style="font-size:26px;margin-bottom:10px">📍</div>
+          <h3 style="margin:0 0 6px;font-size:16.5px">Live Job Updates</h3>
+          <p class="text-secondary" style="margin:0;font-size:13.5px">Know when your booking is confirmed, when work starts, and when it is complete.</p>
+        </div>
+        <div class="card reveal delay-3">
+          <div style="font-size:26px;margin-bottom:10px">🤝</div>
+          <h3 style="margin:0 0 6px;font-size:16.5px">Pay After Completion</h3>
+          <p class="text-secondary" style="margin:0;font-size:13.5px">Pay via UPI, Cash, or Card once your service is completed to your satisfaction.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Top-Rated Professionals -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <h2>Top-Rated Professionals Near You</h2>
+          <p>Highly reviewed experts ready for your home projects.</p>
+        </div>
+        <a href="services.html" class="btn btn-secondary">Compare All Pros →</a>
+      </div>
+      <div class="grid-3" id="home-providers-grid"></div>
+    </div>
+  </section>
+
+  <!-- Simple How It Works -->
+  <section class="section" id="how-it-works" style="background:var(--bg-surface);border-top:1px solid var(--border-light);border-bottom:1px solid var(--border-light)">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <h2>Book a service in 3 easy steps</h2>
+          <p>From finding the right pro to getting the job done.</p>
+        </div>
+      </div>
+      <div class="grid-3">
+        <div class="card reveal">
+          <div class="badge badge-accepted mb-2">Step 1</div>
+          <h3 style="margin:0 0 6px;font-size:18px">Pick a Service &amp; Compare</h3>
+          <p class="text-secondary" style="margin:0;font-size:14px">Browse categories, read real customer reviews, and compare prices from trusted local pros.</p>
+        </div>
+        <div class="card reveal delay-1">
+          <div class="badge badge-accepted mb-2">Step 2</div>
+          <h3 style="margin:0 0 6px;font-size:18px">Choose Date, Time &amp; Address</h3>
+          <p class="text-secondary" style="margin:0;font-size:14px">Select a convenient time slot that fits your schedule and confirm your visit.</p>
+        </div>
+        <div class="card reveal delay-2">
+          <div class="badge badge-completed mb-2">Step 3</div>
+          <h3 style="margin:0 0 6px;font-size:18px">Get It Done &amp; Leave a Review</h3>
+          <p class="text-secondary" style="margin:0;font-size:14px">Track live progress from arrival to completion, pay comfortably, and rate your experience.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Reviews -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <h2>What customers say</h2>
+          <p>Real feedback from households who booked through ServiceConnect.</p>
+        </div>
+      </div>
+      <div class="grid-3" id="home-reviews-grid"></div>
+    </div>
+  </section>
+
+  <!-- Partner CTA Banner -->
+  <section class="section" style="padding-top:10px">
+    <div class="container">
+      <div class="cta-banner reveal">
+        <div>
+          <h2 style="margin:0 0 8px;font-size:28px">Are you a skilled technician or service pro?</h2>
+          <p style="margin:0;color:#cbd5e1;max-width:560px">
+            Join ServiceConnect to receive local job requests, manage your own schedule, and grow your earnings.
+          </p>
+        </div>
+        <div class="flex gap-2 flex-wrap">
+          <a href="register.html?role=provider" class="btn btn-primary btn-lg" style="background:#ffffff;color:var(--brand-700)">Join as a Pro</a>
+          <a href="services.html" class="btn btn-secondary btn-lg" style="background:rgba(255,255,255,0.12);color:#ffffff;border-color:rgba(255,255,255,0.28)">Explore Services</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="app-footer"></div>
+
+  <script defer src="js/store.js"></script>
+  <script defer src="js/ui.js"></script>
+  <script defer src="js/pages/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Panel — ServiceConnect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="app-navbar"></div>
+
+  <div class="dashboard-shell">
+    <aside class="sidebar">
+      <div class="sidebar-title">Admin Panel</div>
+      <div class="sidebar-nav">
+        <button type="button" class="sidebar-btn active" data-tab="approvals">
+          <span>Pro Approvals</span>
+          <span class="sidebar-count" id="admin-count-approvals">0</span>
+        </button>
+        <button type="button" class="sidebar-btn" data-tab="bookings">
+          <span>All Bookings</span>
+          <span class="sidebar-count" id="admin-count-bookings">0</span>
+        </button>
+        <button type="button" class="sidebar-btn" data-tab="categories">
+          <span>Categories</span>
+          <span class="sidebar-count" id="admin-count-categories">0</span>
+        </button>
+        <button type="button" class="sidebar-btn" data-tab="users">
+          <span>Users</span>
+          <span class="sidebar-count" id="admin-count-users">0</span>
+        </button>
+        <button type="button" class="sidebar-btn" data-tab="complaints">
+          <span>Support Tickets</span>
+          <span class="sidebar-count" id="admin-count-complaints">0</span>
+        </button>
+        <button type="button" class="sidebar-btn" data-tab="reports">
+          <span>Reports</span>
+        </button>
+      </div>
+    </aside>
+
+    <main>
+      <div class="flex items-center justify-between flex-wrap gap-2 mb-3 anim-fade-up">
+        <div>
+          <h1 style="margin:0;font-size:26px">Admin Console</h1>
+          <p class="text-muted" style="margin:4px 0 0;font-size:14px">Approve professionals, manage categories &amp; users, and track business metrics.</p>
+        </div>
+      </div>
+
+      <div class="grid-4 mb-4 anim-fade-up delay-1" id="admin-stats"></div>
+
+      <section id="tab-approvals">
+        <div class="card mb-3">
+          <h3 style="margin:0 0 4px">Professional Verification Queue</h3>
+          <p class="text-muted" style="margin:0;font-size:13.5px">Approved professionals appear in customer search results.</p>
+        </div>
+        <div id="admin-providers-list" style="display:flex;flex-direction:column;gap:12px"></div>
+      </section>
+
+      <section id="tab-bookings" class="hidden">
+        <div class="card mb-3">
+          <div class="pill-tabs" id="admin-booking-filters">
+            <button type="button" class="pill-tab active" data-status="ALL">All</button>
+            <button type="button" class="pill-tab" data-status="PENDING">Requested</button>
+            <button type="button" class="pill-tab" data-status="ACCEPTED">Confirmed</button>
+            <button type="button" class="pill-tab" data-status="IN_PROGRESS">In Progress</button>
+            <button type="button" class="pill-tab" data-status="COMPLETED">Completed</button>
+            <button type="button" class="pill-tab" data-status="REJECTED">Declined</button>
+            <button type="button" class="pill-tab" data-status="CANCELLED">Cancelled</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Code</th>
+                <th>Service</th>
+                <th>Customer</th>
+                <th>Professional</th>
+                <th>Schedule</th>
+                <th>Amount</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="admin-bookings-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="tab-categories" class="hidden">
+        <div class="grid-2" style="align-items:start">
+          <div class="card">
+            <h3 style="margin:0 0 14px">Service Categories</h3>
+            <div id="admin-categories-list" style="display:flex;flex-direction:column;gap:10px"></div>
+          </div>
+
+          <div class="card">
+            <h3 style="margin:0 0 14px">Add Category</h3>
+            <form id="add-category-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="cat-name">Category Name</label>
+                  <input type="text" id="cat-name" class="form-control" placeholder="e.g. Pest Control" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="cat-icon">Icon Emoji</label>
+                  <input type="text" id="cat-icon" class="form-control" placeholder="🛡️" value="🛠️" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="cat-desc">Description</label>
+                <textarea id="cat-desc" class="form-control" rows="2" placeholder="Short description for customers..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width:100%">+ Create Category</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section id="tab-users" class="hidden">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Role</th>
+                <th>City</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="admin-users-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="tab-complaints" class="hidden">
+        <div id="admin-complaints-list" style="display:flex;flex-direction:column;gap:12px"></div>
+      </section>
+
+      <section id="tab-reports" class="hidden">
+        <div class="grid-2" id="admin-reports-grid"></div>
+      </section>
+    </main>
+  </div>
+
+  <div id="app-footer"></div>
+
+  <script defer src="js/store.js"></script>
+  <script defer src="js/ui.js"></script>
+  <script defer src="js/pages/admin.js"></script>
+</body>
+</html>

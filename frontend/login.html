@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Log In — ServiceConnect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="app-navbar"></div>
+
+  <main class="auth-split">
+    <div class="auth-showcase anim-fade-up">
+      <span class="badge" style="background:rgba(255,255,255,0.16);color:#fff;margin-bottom:14px">Trusted Home Services</span>
+      <h1 style="margin:0 0 10px;font-size:32px;line-height:1.18">Welcome back to ServiceConnect</h1>
+      <p style="margin:0 0 22px;color:#dbeafe;font-size:15px">
+        Sign in to check your upcoming bookings, chat with your service pro, or manage your daily jobs.
+      </p>
+
+      <div class="auth-benefit">
+        <span style="font-size:20px">🕒</span>
+        <div>
+          <div class="fw-700" style="font-size:14.5px">Live Booking Updates</div>
+          <div style="font-size:13px;color:#dbeafe">Follow every step from confirmation to job completion.</div>
+        </div>
+      </div>
+
+      <div class="auth-benefit">
+        <span style="font-size:20px">⭐</span>
+        <div>
+          <div class="fw-700" style="font-size:14.5px">Verified Local Professionals</div>
+          <div style="font-size:13px;color:#dbeafe">Compare transparent prices and real household reviews.</div>
+        </div>
+      </div>
+
+      <div class="auth-benefit">
+        <span style="font-size:20px">🔒</span>
+        <div>
+          <div class="fw-700" style="font-size:14.5px">Safe &amp; Simple Payments</div>
+          <div style="font-size:13px;color:#dbeafe">Pay via UPI, Cash, or Card only after the job is done.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="auth-card anim-scale-pop delay-1">
+      <h2 style="margin:0 0 6px;font-size:24px">Sign in to your account</h2>
+      <p class="text-muted" style="margin:0 0 24px;font-size:14px">Enter your email and password to continue.</p>
+
+      <form id="login-form">
+        <div class="form-group">
+          <label class="form-label" for="login-email">Email Address</label>
+          <input type="email" id="login-email" class="form-control" placeholder="name@example.com" required />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="login-password">Password</label>
+          <div class="input-wrap">
+            <input type="password" id="login-password" class="form-control" placeholder="Enter your password" style="padding-right:64px" required />
+            <button type="button" class="toggle-pass-btn" id="toggle-login-pass">Show</button>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-lg" style="width:100%;margin-top:6px">Log In</button>
+      </form>
+
+      <p class="text-secondary" style="text-align:center;font-size:14px;margin:20px 0 0">
+        New to ServiceConnect? <a href="register.html" class="text-brand fw-700">Create an account</a>
+      </p>
+
+      <!-- Discreet helper for trying different roles -->
+      <div style="margin-top:20px;padding-top:16px;border-top:1px solid var(--border-light);text-align:center">
+        <button type="button" class="btn btn-ghost btn-sm" id="toggle-sample-accounts" style="font-size:12.5px">
+          Want to preview? Try a sample account ▾
+        </button>
+        <div id="sample-accounts-panel" class="hidden mt-2" style="background:var(--bg-subtle);padding:12px;border-radius:var(--radius-md)">
+          <div class="flex flex-wrap gap-2" style="justify-content:center">
+            <button type="button" class="btn btn-secondary btn-sm" data-demo-role="CUSTOMER">Customer Account</button>
+            <button type="button" class="btn btn-secondary btn-sm" data-demo-role="PROVIDER">Service Pro Account</button>
+            <button type="button" class="btn btn-secondary btn-sm" data-demo-role="ADMIN">Admin Account</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="app-footer"></div>
+
+  <script defer src="js/store.js"></script>
+  <script defer src="js/ui.js"></script>
+  <script defer src="js/pages/login.js"></script>
+</body>
+</html>

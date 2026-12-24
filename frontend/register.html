@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Account — ServiceConnect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="app-navbar"></div>
+
+  <main class="auth-split">
+    <div class="auth-showcase anim-fade-up">
+      <span class="badge" style="background:rgba(255,255,255,0.16);color:#fff;margin-bottom:14px">Join ServiceConnect</span>
+      <h1 style="margin:0 0 10px;font-size:32px;line-height:1.18">Get started in under 60 seconds</h1>
+      <p style="margin:0 0 22px;color:#dbeafe;font-size:15px">
+        Whether you need a trusted electrician at home or want to grow your local service business, you are in the right place.
+      </p>
+
+      <div class="auth-benefit">
+        <span style="font-size:20px">🏠</span>
+        <div>
+          <div class="fw-700" style="font-size:14.5px">For Homeowners &amp; Families</div>
+          <div style="font-size:13px;color:#dbeafe">Book trusted help, compare rates, and track arrival live.</div>
+        </div>
+      </div>
+
+      <div class="auth-benefit">
+        <span style="font-size:20px">🧰</span>
+        <div>
+          <div class="fw-700" style="font-size:14.5px">For Service Professionals</div>
+          <div style="font-size:13px;color:#dbeafe">Set your own pricing, control your availability, and accept nearby jobs.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="auth-card anim-scale-pop delay-1">
+      <h2 style="margin:0 0 6px;font-size:24px">Create your free account</h2>
+      <p class="text-muted" style="margin:0 0 18px;font-size:14px">Choose how you want to use ServiceConnect.</p>
+
+      <!-- Visual Role Selector -->
+      <div class="role-choice-grid" id="role-choice-grid">
+        <button type="button" class="role-choice-card selected" data-role="CUSTOMER">
+          <div style="font-size:22px;margin-bottom:4px">🏠</div>
+          <div class="fw-700" style="font-size:14.5px">I need a service</div>
+          <div class="text-muted" style="font-size:12px">Book local pros</div>
+        </button>
+        <button type="button" class="role-choice-card" data-role="PROVIDER">
+          <div style="font-size:22px;margin-bottom:4px">🧰</div>
+          <div class="fw-700" style="font-size:14.5px">I'm a service pro</div>
+          <div class="text-muted" style="font-size:12px">Offer skills &amp; earn</div>
+        </button>
+      </div>
+
+      <form id="register-form">
+        <input type="hidden" id="reg-role" value="CUSTOMER" />
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="reg-name">Full Name</label>
+            <input type="text" id="reg-name" class="form-control" placeholder="e.g. Karthik Raja" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="reg-phone">Mobile Number</label>
+            <input type="tel" id="reg-phone" class="form-control" placeholder="+91 98400 12345" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="reg-email">Email Address</label>
+            <input type="email" id="reg-email" class="form-control" placeholder="name@example.com" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="reg-city">City</label>
+            <input type="text" id="reg-city" class="form-control" value="Chennai" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="reg-password">Create Password</label>
+          <div class="input-wrap">
+            <input type="password" id="reg-password" class="form-control" placeholder="At least 6 characters" minlength="6" style="padding-right:64px" required />
+            <button type="button" class="toggle-pass-btn" id="toggle-reg-pass">Show</button>
+          </div>
+        </div>
+
+        <!-- Animated Provider Details Drawer -->
+        <div id="provider-extra-fields" class="hidden anim-fade-up" style="background:var(--bg-page);border:1px solid var(--border-light);border-radius:var(--radius-md);padding:16px;margin-bottom:16px">
+          <div class="fw-700 mb-2" style="font-size:13.5px;color:var(--brand-700)">Your Service Profile</div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="reg-category">Trade / Category</label>
+              <select id="reg-category" class="form-control"></select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="reg-exp">Years of Experience</label>
+              <input type="number" id="reg-exp" class="form-control" value="3" min="0" max="50" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="reg-area">Areas You Serve</label>
+            <input type="text" id="reg-area" class="form-control" placeholder="e.g. Velachery, Adyar &amp; Guindy" />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="reg-service-name">Primary Service Name</label>
+              <input type="text" id="reg-service-name" class="form-control" placeholder="e.g. Home Wiring Check" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="reg-service-price">Starting Price (₹)</label>
+              <input type="number" id="reg-service-price" class="form-control" placeholder="399" min="99" />
+            </div>
+          </div>
+          <div class="form-group" style="margin-bottom:0">
+            <label class="form-label" for="reg-bio">About Your Work</label>
+            <textarea id="reg-bio" class="form-control" rows="2" placeholder="Tell customers about your experience and tools..."></textarea>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-lg" style="width:100%">Create Account</button>
+      </form>
+
+      <p class="text-secondary" style="text-align:center;font-size:14px;margin:20px 0 0">
+        Already have an account? <a href="login.html" class="text-brand fw-700">Log in</a>
+      </p>
+    </div>
+  </main>
+
+  <div id="app-footer"></div>
+
+  <script defer src="js/store.js"></script>
+  <script defer src="js/ui.js"></script>
+  <script defer src="js/pages/register.js"></script>
+</body>
+</html>
