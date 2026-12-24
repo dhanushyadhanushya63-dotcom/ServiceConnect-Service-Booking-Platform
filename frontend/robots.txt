@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /index.html
+Allow: /services.html
+Allow: /login.html
+Allow: /register.html
+Disallow: /customer-dashboard.html
+Disallow: /provider-dashboard.html
+Disallow: /admin-dashboard.html
