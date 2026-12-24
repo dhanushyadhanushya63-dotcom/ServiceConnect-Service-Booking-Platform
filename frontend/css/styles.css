@@ -1479,3 +1479,12 @@ tr:last-child td {
   outline: 3px solid rgba(37, 99, 235, 0.45);
   outline-offset: 2px;
 }
+
+@media print {
+  .navbar, .sidebar, .footer, .compare-tray, .toast-container {
+    display: none !important;
+  }
+  body {
+    background: #ffffff;
+  }
+}
