@@ -1,0 +1,73 @@
+{
+  "info": {
+    "name": "ServiceConnect REST API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "End-to-end API collection for ServiceConnect Spring Boot + MySQL backend"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:8080/api" }
+  ],
+  "item": [
+    {
+      "name": "Health Check",
+      "request": { "method": "GET", "url": "{{baseUrl}}/health" }
+    },
+    {
+      "name": "Login (Customer)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"customer@serviceconnect.in\",\n  \"password\": \"password123\"\n}"
+        },
+        "url": "{{baseUrl}}/auth/login"
+      }
+    },
+    {
+      "name": "Register Customer",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Karthik Raja\",\n  \"email\": \"karthik@example.com\",\n  \"password\": \"password123\",\n  \"phone\": \"+91 98400 12345\",\n  \"role\": \"CUSTOMER\",\n  \"city\": \"Chennai\"\n}"
+        },
+        "url": "{{baseUrl}}/auth/register"
+      }
+    },
+    {
+      "name": "Get Categories",
+      "request": { "method": "GET", "url": "{{baseUrl}}/categories" }
+    },
+    {
+      "name": "Search Approved Providers (Electricians)",
+      "request": { "method": "GET", "url": "{{baseUrl}}/providers?categoryId=1&sortBy=rating" }
+    },
+    {
+      "name": "Create Booking",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"customerId\": 1,\n  \"providerId\": 101,\n  \"serviceId\": 201,\n  \"serviceDate\": \"2026-12-28\",\n  \"timeSlot\": \"10:00 AM – 11:00 AM\",\n  \"address\": \"Flat 4B, Lotus Enclave, Adyar, Chennai\",\n  \"notes\": \"Switchboard sparking slightly\",\n  \"paymentMethod\": \"UPI\"\n}"
+        },
+        "url": "{{baseUrl}}/bookings"
+      }
+    },
+    {
+      "name": "Update Booking Status (ACCEPT)",
+      "request": {
+        "method": "PATCH",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"status\": \"ACCEPTED\"\n}" },
+        "url": "{{baseUrl}}/bookings/5003/status"
+      }
+    },
+    {
+      "name": "Admin Business Report",
+      "request": { "method": "GET", "url": "{{baseUrl}}/admin/reports" }
+    }
+  ]
+}
