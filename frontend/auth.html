@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Redirecting — ServiceConnect</title>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    window.location.replace(params.get('tab') === 'register' ? 'register.html' : 'login.html');
+  </script>
+</head>
+<body></body>
+</html>
