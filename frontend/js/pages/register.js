@@ -28,7 +28,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const normalized = role && role.toUpperCase() === 'PROVIDER' ? 'PROVIDER' : 'CUSTOMER';
     regRoleInput.value = normalized;
     roleCards.forEach((card) => {
-      card.classList.toggle('selected', card.getAttribute('data-role') === normalized);
+      const active = card.getAttribute('data-role') === normalized;
+      card.classList.toggle('selected', active);
+      card.setAttribute('aria-pressed', String(active));
     });
     providerFields.classList.toggle('hidden', normalized !== 'PROVIDER');
   }
