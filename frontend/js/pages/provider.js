@@ -256,8 +256,13 @@ document.addEventListener('DOMContentLoaded', () => {
     e.preventDefault();
     const provider = api.getProviderByUserId(user.id);
     if (!provider) return;
+    const svcName = document.getElementById('svc-name').value.trim();
+    if (!svcName) {
+      ui.toast('Please enter a valid service name.', 'error');
+      return;
+    }
     const res = api.addProviderService(provider.id, {
-      name: document.getElementById('svc-name').value,
+      name: svcName,
       basePrice: document.getElementById('svc-price').value,
       durationMins: document.getElementById('svc-duration').value,
       description: document.getElementById('svc-desc').value
