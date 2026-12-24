@@ -14,7 +14,8 @@
   }
 
   function formatCurrency(amount) {
-    const num = Number(amount) || 0;
+    const raw = Number(amount);
+    const num = Number.isFinite(raw) ? raw : 0;
     return '₹' + num.toLocaleString('en-IN');
   }
 
