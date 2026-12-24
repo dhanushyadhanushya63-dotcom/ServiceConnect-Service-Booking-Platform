@@ -921,6 +921,12 @@
         .sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
     },
 
+    getBookingByCode(code) {
+      const db = loadDb();
+      const found = db.bookings.find((b) => b.bookingCode.toUpperCase() === String(code || '').trim().toUpperCase());
+      return found ? enrichBooking(db, found) : null;
+    },
+
     getAllBookings() {
       const db = loadDb();
       return db.bookings.map((b) => enrichBooking(db, b)).sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
