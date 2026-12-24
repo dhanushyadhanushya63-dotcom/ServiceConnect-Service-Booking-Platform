@@ -462,6 +462,14 @@ document.addEventListener('DOMContentLoaded', () => {
     renderProviders();
   });
 
+  queryInput.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && queryInput.value) {
+      queryInput.value = '';
+      state.query = '';
+      renderProviders();
+    }
+  });
+
   sortSelect.addEventListener('change', () => {
     state.sortBy = sortSelect.value;
     renderProviders();
