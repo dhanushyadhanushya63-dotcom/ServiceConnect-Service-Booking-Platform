@@ -31,7 +31,7 @@ document.addEventListener('DOMContentLoaded', () => {
       .map(
         (c) => `
         <button type="button" class="pill-tab ${String(state.categoryId) === String(c.id) ? 'active' : ''}" data-cat="${c.id}">
-          ${ui.escapeHtml(c.icon)} ${ui.escapeHtml(c.name)}
+          ${ui.escapeHtml(c.icon)} ${ui.escapeHtml(c.name)} (${c.providerCount})
         </button>
       `
       )
