@@ -1472,3 +1472,7 @@ tr:last-child td {
   border-radius: var(--radius-lg);
   color: var(--text-muted);
 }
+
+.category-card:active {
+  transform: translateY(-1px) scale(0.99);
+}
