@@ -96,7 +96,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const params = new URLSearchParams();
     if (q) params.set('q', q);
     if (cat && cat !== 'ALL') params.set('cat', cat);
-    window.location.href = `services.html?${params.toString()}`;
+    const qs = params.toString();
+    window.location.href = qs ? `services.html?${qs}` : 'services.html';
   });
 
   document.querySelectorAll('[data-quick-cat]').forEach((btn) => {
