@@ -1500,7 +1500,6 @@ tr:last-child td {
   transform: translateY(-1px) scale(0.99);
 }
 
-/* Warm theme tokens applied */
 /* ---------- Warm Consumer Home Components ---------- */
 .hero-trust-strip {
   display: flex;
