@@ -59,6 +59,11 @@ document.addEventListener('DOMContentLoaded', () => {
       return b.id - a.id;
     });
 
+    if (!sorted.length) {
+      container.innerHTML = `<div class="empty-state">No professionals registered yet.</div>`;
+      return;
+    }
+
     container.innerHTML = sorted
       .map(
         (p) => `
