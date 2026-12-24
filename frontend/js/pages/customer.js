@@ -215,7 +215,7 @@ document.addEventListener('DOMContentLoaded', () => {
           </div>
           <div class="form-group">
             <label class="form-label" for="review-comment">Your Review</label>
-            <textarea id="review-comment" class="form-control" rows="3" placeholder="Share punctuality, quality of work, and pricing..." required></textarea>
+            <textarea id="review-comment" class="form-control" rows="3" minlength="8" placeholder="Share punctuality, quality of work, and pricing..." required></textarea>
           </div>
           <button type="submit" class="btn btn-primary" style="width:100%">Submit Review</button>
         </form>
