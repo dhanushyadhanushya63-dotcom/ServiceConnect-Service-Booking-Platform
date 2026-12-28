@@ -301,7 +301,7 @@ document.addEventListener('DOMContentLoaded', () => {
           <div class="form-row">
             <div class="form-group">
               <label class="form-label" for="book-date">Visit Date</label>
-              <input type="date" id="book-date" class="form-control" value="${tomorrow}" min="${new Date().toISOString().split('T')[0]}" required />
+              <input type="date" id="book-date" class="form-control" value="${tomorrow}" min="${new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().split('T')[0]}" required />
             </div>
             <div class="form-group">
               <label class="form-label" for="book-slot">Preferred Time</label>
