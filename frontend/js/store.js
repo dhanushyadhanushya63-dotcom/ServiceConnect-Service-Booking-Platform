@@ -791,6 +791,10 @@
       if (filters.categoryId && filters.categoryId !== 'ALL') {
         list = list.filter((p) => p.categoryId === Number(filters.categoryId));
       }
+      if (filters.city && filters.city !== 'ALL') {
+        const targetCity = filters.city.trim().toLowerCase();
+        list = list.filter((p) => p.city.toLowerCase() === targetCity);
+      }
       if (filters.availableOnly) {
         list = list.filter((p) => p.available);
       }
